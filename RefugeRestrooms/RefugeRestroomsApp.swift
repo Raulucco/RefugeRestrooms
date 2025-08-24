@@ -9,9 +9,10 @@ import SwiftUI
 
 @main
 struct RefugeRestroomsApp: App {
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView().environment(\.httpClient, RestRoomClient())
         }
     }
 }
